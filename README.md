@@ -1,5 +1,6 @@
 # Nova Threads 🧵
 
+ 
 A modern ecommerce storefront for clothing — men, women and kids — built with
 **Next.js** and **Tailwind CSS**. Prices are in **INR (₹)**.
 
