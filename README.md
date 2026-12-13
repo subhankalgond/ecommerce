@@ -4,7 +4,7 @@
 A modern ecommerce storefront for clothing — men, women and kids — built with
 **Next.js** and **Tailwind CSS**. Prices are in **INR (₹)**.
 
-Payments support **two providers** — configure either or both:
+Payments support **two.   providers** — configure either or both:
 
 - **Stripe Checkout** (test mode) — international cards, Apple Pay
 - **Razorpay** (test mode) — UPI, Indian cards, netbanking, wallets
